@@ -10,10 +10,10 @@ import { parcours } from "@/data/timeline"
 
 
     <ol class="timeline">
-      <li v-for="etape in parcours" :key="etape.annee" class="timeline-item">
+      <li v-for="etape in parcours" :key="`${etape.annee}-${etape.titre}`" class="timeline-item">
         <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
-          <span class="timeline-year">{{etape.annee}}}</span>
+          <span class="timeline-year">{{etape.annee}}</span>
           <h3>{{etape.titre}}</h3>
           <p>{{etape.description}}</p>
         </div>

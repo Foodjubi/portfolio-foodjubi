@@ -54,5 +54,20 @@ export const projets = [
         competences: ["Vue.js 3", "JavaScript", "HTML", "Git / GitHub", "Vite"],
         fonctionnalites: ["Composants Vue", "Recherche et filtres", "Navigation vers les details", "GitHub Pages"],
         url: "https://github.com/Foodjubi/portfolio-foodjubi"
+    },
+    {
+        id: 5,
+        slug: "php-orga",
+        title: "Organisation PHP plugin PocketMine",
+        category: "PHP",
+        techno: "PHP",
+        status: "En cours",
+        image: "monpluginbedrock.jpg",
+        description: "Plugin développé en php pour le serveur minecraft Plugonium.",
+        details: "Voici mon organisation de mes plugins développés en php pour le serveur Minecraft Plugonium.",
+        competences: ["PHP"],
+        fonctionnalites: ["PHP", "PocketMine"],
+        url: "https://github.com/MonPlugin"
     }
+
 ]

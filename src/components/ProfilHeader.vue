@@ -1,4 +1,5 @@
 <script setup>
+const cvUrl = `${import.meta.env.BASE_URL}CV_Julien_Gaubert.pdf`
 
 </script>
 
@@ -11,8 +12,11 @@
 
       Au fil des années, j'ai exploré plusieurs technologies, notamment Python avec la création de bots Discord (discord.py), ainsi que Java à travers le développement de plugins et de mods Minecraft.
 
-      Je recherche principalement un stage en développement informatique afin de découvrir le milieu professionnel, acquérir de l'expérience et progresser vers davantage d'autonomie. Je suis également intéressé par les formations permettant d'approfondir mes compétences.</p>
+      J'effectue un stage au sein du service développement de Plutonium du 8 décembre 2026 au 8 janvier 2027. Je suis également intéressé par les formations permettant d'approfondir mes compétences.</p>
       <div class="hero-actions">
+        <a class="button button-secondary" :href="cvUrl" download="CV_Julien_Gaubert.pdf">
+          Télécharger mon CV
+        </a>
         <a 	href="#projets" class="button button-primary">
           Découvrir mes projets
         </a>
